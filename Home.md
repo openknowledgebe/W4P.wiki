@@ -11,5 +11,7 @@ Rather than finding a platform that suits your needs, you can build your own pla
 
 If that sounds like fun, let's get started!
 
+For more general info, visit: http://w4p.be/
+
 
 
